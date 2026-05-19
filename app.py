@@ -12,20 +12,21 @@ from streamlit_image_comparison import image_comparison
 # PAGE CONFIG
 # =========================================================
 
+import os
+
 st.set_page_config(
     page_title="🔮 Fuzzy Image Studio Pro",
     page_icon="🔮",
     layout="wide"
 )
 
-# =========================================================
-# HEADER IMAGE
-# =========================================================
+# Header Image
+current_dir = os.path.dirname(__file__)
+header_path = os.path.join(current_dir, "header.png")
 
-st.image(
-    "header.png",
-    use_container_width=True
-)
+st.image(header_path, use_container_width=True)
+
+
 
 # =========================================================
 # STYLING - FIXED COLORS
