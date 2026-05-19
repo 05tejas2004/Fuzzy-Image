@@ -1,0 +1,10 @@
+modules = ["python-3.10"]
+
+[nix]
+channel = "stable-23_11"
+
+[deployment]
+run = "sh setup.sh && streamlit run main.py"
+
+[interpreter]
+python = "python3"
