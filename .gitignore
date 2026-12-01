@@ -1,0 +1,27 @@
+# Local runtime and secrets
+.env
+.env.*
+!.env.example
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.sqlite
+*.sqlite3
+*.db
+*.db-*
+*.sqlite3-*
+*.log
+logs/
+data/
+database/
+uploads/
+backups/
+*.bak
+*.backup
+*.zip
+*.7z
+*.pem
+*.key
+credentials.json
+secrets.json
